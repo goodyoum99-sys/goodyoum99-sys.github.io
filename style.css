@@ -117,3 +117,6 @@ footer a{color:#8ff0bd}
   body{padding-bottom:0}
   .bar{display:none}
 }
+
+.strip-wrap{margin-top:18px}
+.strip{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
