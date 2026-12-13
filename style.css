@@ -120,3 +120,6 @@ footer a{color:#8ff0bd}
 
 .strip-wrap{margin-top:18px}
 .strip{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
+
+.price{margin:14px 0 4px;font-size:1.05rem;font-weight:800;color:#0f5132;background:#e8f7ee;border:1px solid #bfe6cf;border-radius:12px;padding:10px 14px;display:inline-block}
+.price span{font-weight:600;color:#3c6b52;font-size:.9rem;margin-inline-end:6px}
